@@ -1,0 +1,7 @@
+# ubfs-0163b3
+*.luac
+*.user
+bin/
+vendor/
+luac.out
+# rkm7-5802
